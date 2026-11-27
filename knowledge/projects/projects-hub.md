@@ -19,6 +19,7 @@ project tersebut.
 |---|---|---|---|
 | **BSB — KPI & KYE** | Bank Sumsel Babel | Produksi (Garansi) | [[bsb-kpi-kye/project-profile]] |
 | Integrasi BP Tapera | Bank Sumsel Babel | ~90.18% | [[integrasi-bp-tapera/project-profile]] |
+| **New Mobile Banking BSB** | Bank Sumsel Babel | Pengadaan (Greenfield) | [[bsb-mobile-banking/project-profile]] |
 | **AI Knowledge Center DPAD** | DPAD DIY | Belum Mulai | [[dpad-chatbot/project-profile]] |
 | **Pentest VMWare BPD Sumut** | BPD Sumut | Aktif | [[bpd-sumut/project-profile]] |
 | **OCELLI Mobile — Sistem Insect Trap** | PT Ocelli Indonesia | Aktif (Presales) | [[ocelli-mobile/project-profile]] |
@@ -29,6 +30,7 @@ project tersebut.
 | Project | Divisi | Status | Project Profile |
 |---|---|---|---|
 | **Bootcamp Internal CRM** | TLab Internal | Perencanaan (At Risk) — 48 keputusan, semua kewenangan PM/PO tertutup; bootcamp 3 hari mulai 13 Okt (hari 1 = workshop requirement); sasaran = core backend; **BRD v4.0 final** — bahan presentasi hari 1 (clean copy, tanpa sitasi proses); modul mandatory 6 (M6 Ticketing keluar — CR-20261008-001, jadi modul lanjutan roadmap DEC-044); kontrol plane SaaS = fase roadmap terpisah **M9** (DEC-045); **integrasi AI (M10)** masuk MVP minimal (CR-20261008-002) | [[bootcamp-crm/project-profile]] |
+| **Suhu — Career Page** | TLab Group (suhu.co.id) | Aktif | [[suhu-career-page/project-profile]] |
 
 Project pada tabel ini **tidak memiliki klien eksternal** — tidak ada entri di
 `knowledge/clients/`. Dikelola melalui Hermes profile `pm-internal`; profile
