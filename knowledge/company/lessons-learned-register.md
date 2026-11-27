@@ -36,11 +36,10 @@ mendaftarkan LL-nya ke register ini. Lihat §"Prosedur" untuk cara mendaftar.
 | LL-02 | ocelli-mobile | Comms / Scope | Keputusan rapat informal dieksekusi ke kode sebelum CR terbit → backlog CR menumpuk | **Aturan wajib:** CR terbit sebelum implementasi dimulai | **Diterapkan 18-Nov-2026** | `playbooks/change-request-playbook.md` (ai-os-framework) |
 | LL-03 | ocelli-mobile | Quality / Scope | Pengecualian lingkup (3 FR) baru ditemukan saat rekonsiliasi BAST | Jadwalkan gap-analysis minimal 1× di tengah fase development | Terbuka | — |
 | LL-04 | ocelli-mobile | Risk / Stakeholder | Prasyarat Go-Live tidak disiapkan paralel; baru diperiksa setelah BAST | Track prasyarat Go-Live sejak fase (b)/(c), masukkan ke RAID log sejak awal | Terbuka | Template RAID log |
-| LL-05 | ocelli-mobile | Stakeholder | PIC Solution Support belum tercatat saat BA Handover disusun | Tetapkan PIC Solution Support di stakeholder register paling lambat awal fase deployment (g) | **Diputuskan PM 18-Nov-2026** (PIC OCELLI: Abdul) | — |
-| LL-06 | ocelli-mobile | Cost | Estimasi mandays hanya total (9,25), tanpa pecahan per task/FR | Wajib estimasi mandays granular per US/task di Taiga sebelum development | **Disetujui PM 18-Nov-2026** | Template project Taiga |
-| LL-07 | ocelli-mobile | Quality | Cakupan test timpang — API kuat, mobile/E2E lemah | Alokasikan waktu membenahi lingkungan test mobile + perluas Maestro | Terbuka | — |
-| LL-08 | ocelli-mobile | Scope / Quality | Artefak analisis (DFD/ERD/use case/test case) tidak disinkronkan saat baseline naik versi mayor | Checklist penyelarasan turunan setiap baseline naik versi mayor | Terbuka | — |
-| LL-09 | ocelli-mobile | Risk / Security | Kredensial demo tercatat inline di MoM yang bisa dibagikan ke klien | Review redaksi kredensial wajib sebelum MoM dibagikan ke pihak luar | Terbuka | — |
+| LL-05 | ocelli-mobile | Cost | Estimasi mandays hanya total (9,25), tanpa pecahan per task/FR | Wajib estimasi mandays granular per US/task di Taiga sebelum development | **Disetujui PM 18-Nov-2026** | Template project Taiga |
+| LL-06 | ocelli-mobile | Quality | Cakupan test timpang — API kuat, mobile/E2E lemah | Alokasikan waktu membenahi lingkungan test mobile + perluas Maestro | Terbuka | — |
+| LL-07 | ocelli-mobile | Scope / Quality | Artefak analisis (DFD/ERD/use case/test case) tidak disinkronkan saat baseline naik versi mayor | Checklist penyelarasan turunan setiap baseline naik versi mayor | Terbuka | — |
+| LL-08 | ocelli-mobile | Risk / Security | Kredensial demo tercatat inline di MoM yang bisa dibagikan ke klien | Review redaksi kredensial wajib sebelum MoM dibagikan ke pihak luar | Terbuka | — |
 
 ## Sumber
 
