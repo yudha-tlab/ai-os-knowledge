@@ -4,7 +4,7 @@ type: hub
 status: active
 version: "1.1"
 created: "2026-07-03"
-updated: "2026-07-12"
+updated: "2026-11-23"
 parent_hub: "[[knowledge-hub]]"
 ---
 
@@ -22,6 +22,7 @@ Manager di Teknologi Kode Indonesia (TLAB).
 - [[service]]
 - [[project-information-architecture-v1]] — dokumentasi struktur project AI OS (referensi utama)
 - [[lessons-learned-register]] — register lintas-proyek pelajaran dari setiap proyek (OPA)
+- [[brand-tlab-slide]] — brand & template slide presentasi TLab (palet, font, layout, aset logo)
 
 ## Dokumen Terkait (Domain Lain)
 
