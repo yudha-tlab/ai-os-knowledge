@@ -2,8 +2,12 @@
 title: "Project Profile — SIMWASKRA"
 type: project-profile
 status: active
-version: "1.0"
+version: "2.0"
 created: "2026-10-20"
+modified: "2026-11-26"
+changelog:
+  - date: 2026-11-26
+    purpose: "Record URL produksi klien + status deployment 11 Nov 2026"
 ---
 
 # Project Profile — SIMWASKRA
@@ -62,6 +66,13 @@ diidentifikasi dan akan digali pada sesi requirement berikutnya.
 | Source code | `git@gitlab-tlab:simwasda/simwasda-fi4.git` → `/home/debian/Projects/upstream-tlab/simwasda/simwasda-fi4` |
 | Project tracker | Taiga project **128** — https://taiga.tlab.co.id/project/simwasda |
 
+## Lingkungan & Endpoint
+
+| Lingkungan | URL | Keterangan |
+|---|---|---|
+| **Produksi klien (publik)** | `https://simwas.karanganyarkab.go.id` (redirect → `/admin/login`) | Sistem produksi Inspektorat Karanganyar; paket penyesuaian **sudah di-deploy 11 November 2026** |
+| Testing TLab (lokal/LAN) | `http://localhost:8081/admin` / `http://10.1.101.3:8081/admin` | Environment uji TLab; tanpa akses publik |
+
 > **Struktur ISO dibuat 26-Okt-2026** — 10 folder fase 07.01.01 s/d 07.08.02,
 > masing-masing dengan `source-docs/`, `generated-docs/`, `mom/`, `final-output/`
 > (+ `test-cases/` & `user-guide/` di 07.04.01). Standar: MSM-TLab-03 Rev 002.
@@ -77,7 +88,8 @@ diidentifikasi dan akan digali pada sesi requirement berikutnya.
 | **H-3 Testing hari 1 (Sifa)** | 2026-10-22 | Belum Mulai |
 | **H-4 Testing hari 2 (Sifa)** | 2026-10-23 | Belum Mulai |
 | **H-5 UAT dengan klien** | 2026-10-24 (Sabtu) | At Risk — perlu konfirmasi klien |
-| Demo end-to-end (batas) | 2026-10-25 (Minggu) | At Risk |
+| Demo end-to-end (batas) | 2026-10-25 (Minggu) | Selesai |
+| **Deployment ke production klien** | **2026-11-11** | ✅ Selesai |
 
 Rencana lengkap: [[delivery-plan]]
 
