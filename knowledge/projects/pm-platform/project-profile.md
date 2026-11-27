@@ -63,8 +63,9 @@ Proyek ini menggantikan rencana awal "sidecar Taiga" (`source-docs/design.md`).
 
 > **Catatan migrasi 2026-11-27.** Keempat dokumen semula berada di
 > `~/Projects/internal/ai-os/docs/` — folder root yang **bukan repo git** sehingga
-> tidak ter-version. Dipindahkan ke KB proyek ini. Berkas asli di `docs/` belum
-> dihapus; lihat [[decision-log]] D-003.
+> tidak ter-version. Dipindahkan ke KB proyek ini. Berkas asli di `docs/` **dihapus
+> 2026-11-27** setelah diverifikasi tidak ada rujukan hidup dan isinya setara
+> dengan salinan di sini; lihat [[decision-log]] D-011.
 
 ## Standar Terkait (ai-os-framework)
 

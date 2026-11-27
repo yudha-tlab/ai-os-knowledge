@@ -34,7 +34,7 @@ Lihat [[risk-register]]. Risiko berseverity Tinggi: R-001 (ekstraksi
 
 | ID | Isu | Dampak | Pemilik | Status |
 |---|---|---|---|---|
-| I-01 | Dokumen perencanaan berada di `~/Projects/internal/ai-os/docs/` yang bukan repo git | Tidak ter-version; berisiko hilang; profile lain tidak menemukannya | Yudha | **Closed 2026-11-27** — dipindah ke `knowledge/projects/pm-platform/source-docs/` (D-011). Berkas asli di `docs/` belum dihapus |
+| I-01 | Dokumen perencanaan berada di `~/Projects/internal/ai-os/docs/` yang bukan repo git | Tidak ter-version; berisiko hilang; profile lain tidak menemukannya | Yudha | **Closed 2026-11-27** — dipindah ke `knowledge/projects/pm-platform/source-docs/` (D-011). Berkas asli di `docs/` dihapus 2026-11-27 setelah verifikasi tidak ada rujukan hidup dan isi terbukti setara |
 | I-02 | `workflow.md` (standar gate lintas-proyek) terkubur sebagai dokumen proyek | SOP delivery tidak ditemukan profil lain | Yudha | **Closed 2026-11-27** — dipromosikan ke `ai-os-framework/knowledge/framework/delivery-workflow-gate-standard.md` (D-012) |
 | I-03 | Model cost rate belum diputuskan | Dashboard margin belum bisa dianggap sumber kebenaran | Yudha | Open → Q-002 |
 | I-04 | Kewenangan revisi SOP Taiga Rev #19 belum jelas | Field `Mandays Aktual` tidak bisa ditambahkan | Yudha | Open → Q-007 |
